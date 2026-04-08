@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Backup Files</title>
+</head>
+<body>
+
+<h2>Deleted Files (Backup)</h2>
+
+<ul>
+    {% for file in files %}
+        <li>
+            {{ file }}
+            <a href="/restore/{{ file }}">Restore</a>
+        </li>
+    {% endfor %}
+</ul>
+
+<br>
+<a href="/">Go Back</a>
+
+</body>
+</html>

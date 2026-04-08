@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Backup Files</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>📁 Backup Files</h2>
+
+    <ul style="list-style: none; padding: 0;">
+        {% for file in files %}
+            <li style="
+                background: rgba(255,255,255,0.2);
+                margin: 10px;
+                padding: 10px;
+                border-radius: 8px;
+                transition: 0.3s;
+            " onmouseover="this.style.background='rgba(255,255,255,0.4)'" 
+               onmouseout="this.style.background='rgba(255,255,255,0.2)'">
+
+                📄 {{ file }}
+
+            </li>
+        {% endfor %}
+    </ul>
+
+    <a href="/">
+        <button>⬅ Back</button>
+    </a>
+</div>
+
+</body>
+</html>
